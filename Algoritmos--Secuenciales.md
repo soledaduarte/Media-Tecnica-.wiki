@@ -1,4 +1,3 @@
-
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/9eaceaf5-cb3b-4f5b-a604-4c49f8bd3169)
 ![](https://mujeres360.org/wp-content/uploads/2021/09/algoritmos.jpeg)Welcome to the Media-Tecnica- wiki!
 
