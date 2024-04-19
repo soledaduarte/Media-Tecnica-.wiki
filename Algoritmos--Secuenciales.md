@@ -19,5 +19,11 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 ejercicio suma de dos numeros
 
 
-![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/028bbf51-6860-41c5-8d65-594e81d798d3)
+
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/aba3bc79-5ed3-4e28-9106-d80729b18c8e)
+
+
+
 
