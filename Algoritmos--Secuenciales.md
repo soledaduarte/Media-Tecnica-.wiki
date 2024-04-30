@@ -26,4 +26,4 @@ ejercicio suma de dos numeros
 
 
 
-
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/ad2ad831-5e02-4ae3-ae17-6571554ee592)
