@@ -27,3 +27,6 @@ ejercicio suma de dos numeros
 
 
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/ad2ad831-5e02-4ae3-ae17-6571554ee592)
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/ea3a6532-6a2a-4657-aa9a-3831cc8d235a)
