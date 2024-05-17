@@ -30,3 +30,8 @@ ejercicio suma de dos numeros
 
 
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/ea3a6532-6a2a-4657-aa9a-3831cc8d235a)
+
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/2bf0eee0-9cd8-4dc2-933d-0aeb93bfe709)
+
