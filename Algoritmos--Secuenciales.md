@@ -35,3 +35,7 @@ ejercicio suma de dos numeros
 
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/2bf0eee0-9cd8-4dc2-933d-0aeb93bfe709)
 
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/4fa5e64b-e876-4dff-a38e-467df8f66121)
+
+
