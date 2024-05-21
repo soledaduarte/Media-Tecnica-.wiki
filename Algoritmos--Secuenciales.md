@@ -39,3 +39,12 @@ ejercicio suma de dos numeros
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/4fa5e64b-e876-4dff-a38e-467df8f66121)
 
 
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/99f02c22-8f56-4d82-a6e6-7c22efe66560)
+
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/948c1392-398c-4446-9082-84cf70cfdb58)
+
+
