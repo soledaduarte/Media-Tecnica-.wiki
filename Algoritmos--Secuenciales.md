@@ -48,3 +48,8 @@ ejercicio suma de dos numeros
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/948c1392-398c-4446-9082-84cf70cfdb58)
 
 
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/7501c2c2-5dc8-41a2-a396-0269811c03da)
+
+
