@@ -53,3 +53,11 @@ ejercicio suma de dos numeros
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/7501c2c2-5dc8-41a2-a396-0269811c03da)
 
 
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/01d57ed6-a15f-4907-bf22-1bb8da6f3725)
+
+
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/52c00e02-1d11-4444-80a3-bee3df1ba047)
+
