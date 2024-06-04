@@ -61,3 +61,39 @@ ejercicio suma de dos numeros
 
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/52c00e02-1d11-4444-80a3-bee3df1ba047)
 
+
+
+
+
+
+
+
+
+
+
+Los vectores en programación son estructuras de datos que permiten almacenar una colección ordenada de elementos del mismo tipo. También se les conoce como arrays en algunos lenguajes de programación. Los elementos dentro de un vector están organizados de forma secuencial, y cada elemento es accesible mediante un índice numérico.
+
+Un ejemplo común de un vector en programación es un vector de enteros en el lenguaje C++:
+
+cpp
+Copiar código
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Declaración e inicialización de un vector de enteros
+    int vector[5] = {1, 2, 3, 4, 5};
+
+    // Accediendo a los elementos del vector e imprimiéndolos
+    for (int i = 0; i < 5; ++i) {
+        cout << "Elemento " << i << ": " << vector[i] << endl;
+    }
+
+    return 0;
+}
+En este ejemplo, se declara un vector de enteros llamado vector con capacidad para 5 elementos. Luego, se inicializa con los valores del 1 al 5. Posteriormente, se recorre el vector utilizando un bucle for para acceder a cada elemento mediante su índice y se imprimen en la consola.
+
+
+
+
+
