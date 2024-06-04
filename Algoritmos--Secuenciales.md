@@ -64,8 +64,17 @@ ejercicio suma de dos numeros
 
 
 
+Los vectores, también conocidos como arrays en muchos lenguajes de programación, son estructuras de datos que nos permiten almacenar múltiples valores del mismo tipo en una sola variable. Estos valores se organizan de forma consecutiva en la memoria, y cada uno de ellos es accesible mediante un índice.
+
+En esencia, un vector es como una lista ordenada de elementos, donde cada elemento tiene una posición única dentro del vector, identificada por un índice. Esta característica facilita la manipulación y gestión de conjuntos de datos de manera eficiente.
+
+Los vectores son ampliamente utilizados en programación para almacenar colecciones de datos, desde simples listas de números hasta matrices multidimensionales y estructuras de datos más complejas. Permiten realizar operaciones como añadir, eliminar, acceder y modificar elementos de manera rápida y sencilla.
 
 
+
+
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/6091abf8-3479-44b7-84ef-0c2d1b5b4a69)
 
 
 
