@@ -91,3 +91,8 @@ Los vectores son ampliamente utilizados en programación para almacenar coleccio
 ![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/74097f11-5e65-4686-a385-aea84d7506fb)
 
 
+
+![image](https://github.com/soledaduarte/Media-Tecnica-/assets/166139612/6b204dd3-303e-4305-ba92-fad2aa07cd26)
+
+
+
